@@ -49,7 +49,7 @@ Tinne Mast, Wim Thiery, Ruchi Gupta, Sebastian Sterl.
 
 ## License
 
-This project is licensed under the CC-BY-4.0 License. See also the LICENSE file.
+This project is licensed under the MIT License. See also the [LICENSE](https://github.com/VUB-HYDR/2026_Mast_et_al/blob/main/LICENSE) file.
 
 ## References
 Brown, T., Hörsch, J., & Schlachtberger, D. (2018). PyPSA: Python for Power System Analysis. https://doi.org/10.5334/jors.188
