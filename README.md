@@ -9,7 +9,7 @@ Abstract:
 
 1. Clone the GitHub repository:
 ```bash
-git clone 
+git clone https://github.com/VUB-HYDR/2026_Mast_et_al.git
 ```
 2. Install the conda environment.
 ```bash
